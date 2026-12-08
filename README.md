@@ -123,3 +123,4 @@ Le projet utilise des outils que les jeunes connaissent par cœur (logiciels de 
 Alex kister pour inspiration
 The ring pour inspiration
 Le reste a faire
+Si le kickStarter est un succès, peut faire des commissions pour des histoires audiovisuelles custom
