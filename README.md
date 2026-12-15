@@ -78,9 +78,9 @@ Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne f
 
 ---
 
-## 4. Le scénarimage
+## 4. Le drawio
 
-![Scénarimage Signal Corrompu](img/scenarimage.jpg)
+![Scénarimage Signal Corrompu](img/signal-corrompu-arg.jpg)
 
 - **Scène 1 (partie 1, le code QR « sauve-moi ») :** Plan sur le bureau sombre d'Alex, éclairé par son écran. Il télécharge `signal_00.mp4`.
     - Cadrage : plan moyen, puis gros plan sur l'écran.
@@ -164,11 +164,6 @@ L'argent récolté servira à payer le matériel (micro de qualité), l'impressi
 ---
 
 ## 8. Sources et crédits
-
-- **[À REMPLIR : une ligne par image du moodboard (au moins 5) et du scénarimage]** « Titre de l'image », par Auteur, [Source](lien), [Licence](lien)
-- **[À REMPLIR : la musique réellement utilisée]** « Titre de la musique », par Auteur, [Pixabay Audio](https://pixabay.com/music/), [Licence](https://pixabay.com/service/license-summary/)
-- **[À REMPLIR : bruitages utilisés, s'il y en a]** « Titre du bruitage », par Auteur, Source, Licence
 - « Orbitron », par Matt McInerney, [Google Fonts](https://fonts.google.com/specimen/Orbitron), Licence SIL Open Font License
 - « Roboto Mono », par Christian Robertson, [Google Fonts](https://fonts.google.com/specimen/Roboto+Mono), Licence Apache 2.0
 - Inspirations : *Le Cercle* (*The Ring*), de Gore Verbinski (2002) ; *The Mandela Catalogue*, d'Alex Kister (2021)
-- Contenu généré par IA : **[À REMPLIR : outil et version, requête utilisée, ou « Aucun » si tu n'en as pas utilisé]**
