@@ -69,7 +69,7 @@ Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne f
 
 ## 3. La direction artistique (moodboard)
 
-![Planche d'inspiration Signal Corrompu : affiche « sauve-moi », double déformé, parasites, sortie de l'écran, palette et typographies](img/moodboard.jpg)
+![Planche d'inspiration Signal Corrompu : affiche « sauve-moi », double déformé, parasites, sortie de l'écran, palette et typographies](moodboard.jpg)
 
 - **Palette : « Écran de nuit »** : Noir profond `#0D141A`, Bleu électrique `#00F0FF`, Violet néon `#8A2BE2` et Rouge alerte `#FF2A4B`.
     - **Quel est le lien avec le projet?** Le noir rappelle la nuit et les écrans sombres. Le bleu et le violet font penser à la lumière d'un ordinateur. Le rouge attire l'œil sur les alertes, comme le message « sauve-moi ».
@@ -86,7 +86,7 @@ Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne f
 
 Le schéma ci-dessous montre le déroulement de l'ARG : les 5 vidéos, les énigmes à résoudre et les deux endroits du monde réel (l'affiche à l'entrée et le code QR du piano). Les trois scènes clés sont décrites plus bas.
 
-![Schéma du déroulement de l'ARG Signal Corrompu : monde réel, énigmes et vidéos](img/scenarimage.jpg)
+![Schéma du déroulement de l'ARG Signal Corrompu : monde réel, énigmes et vidéos](drawio.jpg)
 
 - **Scène 1 (partie 1, le code QR « sauve-moi ») :** Plan sur le bureau sombre d'Alex, éclairé par son écran. Il télécharge `signal_00.mp4`.
     - Cadrage : plan moyen, puis gros plan sur l'écran.
