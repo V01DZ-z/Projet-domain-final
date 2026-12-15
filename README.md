@@ -1,126 +1,174 @@
 # Signal Corrompu
 
-Phrase choc : Un étudiant en multimédia télécharge un fichier vidéo hanté et libère son propre double déformé qui tente de sortir de son écran.
+**Phrase choc : Un code QR à l'entrée de l'école te supplie « sauve-moi ». Derrière, un étudiant piégé dans son écran… et un double qui a pris sa place.**
 
-- Type de projet : Court-métrage d'horreur narré (voix hors champ et montage visuel/powerpoint)
+- Type de projet : Court-métrage d'horreur en ARG (jeu d'enquête avec codes QR, liens cachés et 5 courtes vidéos)
 - Auteur : Jose Emmanuel Machin Garcia
+- Documentation en ligne : **[À REMPLIR : lien de ta page GitHub Pages]**
+
+---
 
 ## 1. L'analyse des besoins
 
 ### Le public cible
 
-Nommer le public cible : Les jeunes de 16 à 25 ans qui aiment les histoires d'horreur sur Internet, les légendes urbaines numériques et les mystères sur YouTube.
+Les étudiants et les jeunes de 16 à 25 ans qui aiment les jeux d'enquête, les mystères, les histoires d'horreur sur Internet et les défis entre amis.
 
-Ce qui est important pour ce public : Une ambiance sonore qui fait peur, un rythme rapide sans longueur, une histoire facile à suivre et un mystère qui donne envie de deviner la fin.
+Ce qui est important pour ce public :
+
+- des énigmes faciles à comprendre, mais amusantes à résoudre ;
+- du mystère qui donne envie de continuer ;
+- pouvoir jouer rapidement avec son téléphone ;
+- une histoire qui avance étape par étape.
 
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |---|---|---|---|
-| (The Ring) | L'idée terrifiante d'un monstre qui sort physiquement d'un écran. | Le style vieille cassette vidéo des années 2000 fait moins peur aux jeunes d'aujourd'hui. | Une version moderne adaptée aux ordinateurs d'aujourd'hui, où la créature est un double déformé du personnage principal. |
-| (The Mandela Catalogue) | L'idée des doubles inquiétants et les bruits d'ambiance très stressants. | L'histoire avance parfois trop lentement et on voit peu les personnages agir. | Une histoire rythmée racontée à la première personne avec un montage visuel dynamique et direct. |
+| *Le Cercle* (*The Ring*) | L'idée terrifiante d'un monstre qui sort d'un écran. | Le spectateur regarde l'histoire sans chercher d'indices lui-même. | Le public participe : il scanne des codes QR et cherche des liens cachés pour faire avancer l'histoire. |
+| *The Mandela Catalogue* | Une ambiance inquiétante avec des doubles déformés et des bruits stressants. | C'est surtout à regarder, et l'histoire peut sembler longue par moments. | 5 courtes parties reliées par des indices à l'école et en ligne, pour donner l'impression de mener une vraie enquête. |
+
+---
 
 ## 2. Le concept
 
-- Une phrase (logline) : En téléchargeant une vidéo corrompue tard le soir, un étudiant en multimédia libère un double déformé de lui-même qui cherche à sortir de son moniteur pour prendre sa place.
-- Format : Court-métrage narré de 8 à 10 minutes (voix au micro accompagnée de visuels, captures d'écran et effets de déformation).
-- Ton et but : Ton sombre, stressant et mystérieux ; le but est de divertir et de donner des frissons aux spectateurs.
+- **Logline :** Alex, un étudiant en multimédia, veut finir son projet à temps, mais un fichier téléchargé libère un double déformé qui veut prendre sa place. Piégé dans l'écran, il ne peut compter que sur les joueurs qui suivent les indices pour s'en sortir.
+- **Format :** Projet ARG en 5 courtes vidéos d'environ 2 minutes chacune, reliées par des énigmes (codes QR et adresses cachées).
+- **Ton et but :** Ton sombre, mystérieux et un peu stressant. Le but est de divertir et de faire vivre une enquête aux étudiants.
 
 ### Les éléments importants appliqués au projet
 
-- Le concept et l'audience : Une vidéo courte de moins de 10 minutes correspond exactement à ce que les 16-25 ans regardent sur YouTube. Le thème d'un fichier d'ordinateur maudit parle directement à une génération qui passe ses soirées devant un écran.
-- L'intrigue :
-    - La situation de départ : Alex, un étudiant en multimédia, travaille tard le soir dans sa chambre éclairée seulement par ses écrans d'ordinateur.
-    - Le déclenchement : En cherchant des effets visuels gratuits en ligne, il télécharge un fichier nommé `signal_00.mp4` qui fait bug son ordinateur et affiche une image toute déformée de sa propre chambre et de lui même.
-    - Le revirement : Alex comprend que le double difforme à l'écran n'est pas une simple vidéo : la créature imite ses gestes avec un léger retard, s'approche de la vitre du moniteur et commence à traverser l'écran (comme dans Le Cercle) pour se débarrasser de lui.
-    - La fin : Après une lutte dans le noir au milieu des grésillements d'écran, on voit Alex assis calmement devant son bureau, mais son visage bug comme une vidéo brisée, tandis que la voix du vrai Alex appelle à l'aide depuis l'intérieur de l'écran.
-- Le personnage principal :
-    - Description (physique et psychologique) : Alex (20 ans), un étudiant créatif, curieux et un peu solitaire, souvent fatigué par ses nuits blanches devant son ordinateur, mais qui veut toujours régler ses problèmes techniques tout seul.
-    - Son désir (ce qu'il veut) : Finir son projet vidéo à temps avec des effets originaux pour impressionner sa classe.
-    - Son besoin (ce qu'il lui faut) : Apprendre à décrocher de ses écrans et demander de l'aide aux autres au lieu de s'isoler face à un danger.
-    - Son évolution : Au début, il trouve le bug informatique amusant et intéressant, mais sa curiosité se transforme vite en panique totale quand son double tente de prendre sa place.
-- L'univers : L'histoire se passe de nuit, aujourd'hui, dans une chambre d'étudiant encombrée de matériel informatique. L'univers à l'intérieur de l'écran est un reflet déformé de la pièce (murs étirés, ombres qui bougent toutes seules, image qui saute), et chaque mouvement du double produit des grésillements électriques.
-- La direction cinématographique : Narration enregistrée au micro qui guide l'histoire du début à la fin ; alternance entre des captures d'écran d'ordinateur, des images déformées de la chambre et des plans serrés sur le moniteur ; éclairage froid venant seulement des écrans (bleu clair, violet et rouge d'alerte) ; ambiance sonore stressante avec des voix déformées et des bruits de parasites.
+- **Le concept et l'audience :** Scanner un code QR et chercher un lien caché, c'est ce que les jeunes font déjà tous les jours avec leur téléphone. Cinq vidéos courtes gardent l'intérêt sans demander trop de temps d'un coup.
+- **L'intrigue :**
+    - **La situation de départ :** À l'entrée de l'école, un code QR avec le message « sauve-moi » attire la curiosité. Il mène à la partie 1, où l'on voit Alex travailler tard le soir et télécharger le fichier `signal_00.mp4`.
+    - **Le déclenchement :** Le fichier fait bugger l'ordinateur d'Alex et affiche une image déformée de sa chambre. Pour voir la suite, les joueurs doivent remettre un lien à l'envers et trouver un lien secret qui débloque les parties 2 et 3.
+    - **Le revirement (plot twist) :** Dans la partie 3, on comprend que la voix qui raconte depuis le début est celle du vrai Alex, piégé dans l'écran. L'Alex qu'on voyait travailler était déjà son double. Un indice mène alors à un lieu précis de l'école (le piano de la cafétéria), où se cache le code QR de la partie 4.
+    - **La fin :** Le lien dans la description de la partie 4 mène à la partie 5. Elle montre la lutte entre le vrai Alex et son double, puis laisse un doute : est-ce bien Alex qui sort de l'écran?
+- **Le personnage principal :**
+    - **Description :** Alex, 20 ans, est grand et mince, avec des cernes, des lunettes et un chandail à capuchon. Il est créatif, curieux et un peu solitaire. Il passe beaucoup de nuits devant ses écrans.
+    - **Son désir (ce qu'il veut) :** Finir son projet multimédia et comprendre ce qui arrive à son ordinateur.
+    - **Son besoin (ce qu'il lui faut) :** Apprendre à demander de l'aide au lieu de tout régler tout seul.
+    - **Son évolution :** Au début, il est intrigué et croit pouvoir tout régler seul. Il devient ensuite inquiet, puis il se met à supplier les joueurs de l'aider (« sauve-moi »). Il apprend à demander de l'aide, mais peut-être trop tard.
+- **L'univers :** L'histoire se passe aujourd'hui, la nuit. Elle mélange deux mondes : des lieux réels de l'école (l'entrée, le piano de la cafétéria) et l'univers sombre des écrans d'Alex, où l'image saute et bégaye. L'élément de folklore est la légende urbaine numérique (comme les creepypastas) : un fichier maudit qui circule sur Internet. S'y ajoute le *doppelgänger*, le double qui prend la place de quelqu'un. L'histoire ne les explique pas : on les voit seulement agir.
+- **La direction cinématographique :**
+    - **Cadrage :** plans serrés sur l'écran et sur le visage d'Alex.
+    - **Éclairage :** éclairage froid venant seulement des écrans (bleu, violet, rouge pour le danger).
+    - **Rythme du montage :** lent au début, puis de plus en plus rapide, avec des coupures brusques et des images qui sautent quand le double approche.
+    - **Son :** voix au micro, bruits de clavier, grésillements et musique sombre.
+    - **Indices cachés :** des indices sont cachés dans le texte et dans l'image des vidéos.
 
 ### En quoi le concept répond aux attentes du public
 
-Le projet utilise des outils que les jeunes connaissent par cœur (logiciels de montage, fichiers vidéo, écrans d'ordinateur) pour créer une peur réaliste, avec une belle ambiance visuelle et sonore qui garde l'attention jusqu'à la dernière seconde.
+Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne font pas que regarder : ils cherchent des indices, s'entraident pour trouver les bons liens et suivent l'histoire jusqu'à la cinquième partie. Tout se fait avec leur téléphone, en quelques minutes à la fois.
+
+---
 
 ## 3. La direction artistique (moodboard)
 
-![Planche d'inspiration Signal Corrompu](img/moodboard.jpg) (placeholder)
+![Planche d'inspiration Signal Corrompu](img/moodboard.jpg)
 
-- Palette : « Écran de nuit » (Noir profond , Bleu électrique , Violet néon  et Rouge alerte ).
-    - Quel est le lien avec le projet? Le noir rappelle la chambre plongée dans le noir, le bleu et le violet imitent la lumière froide des écrans d'ordinateur, et le rouge montre le danger quand le fichier devient incontrôlable.
-- Typographies : **Orbitron** (Gras pour le titre principal et les messages d'erreur) et **Roboto Mono** (Normal et Gras pour les sous-titres et le générique).
-    - Quel est le lien avec le projet? Ces écritures carrées et techniques ressemblent au texte d'un ordinateur ou d'un logiciel vidéo, ce qui renforce le côté numérique de l'histoire.
-- Ambiance sonore et musique : Une voix calme et naturelle au début qui devient de plus en plus stressée, avec une voix grave et déformée pour le double dans l'écran, accompagnée d'une musique sombre de fond, de bruits de clavier et de grésillements électriques.
+- **Palette : « Écran de nuit »** : Noir profond `#0D141A`, Bleu électrique `#00F0FF`, Violet néon `#8A2BE2` et Rouge alerte `#FF2A4B`.
+    - **Quel est le lien avec le projet?** Le noir rappelle la nuit et les écrans sombres. Le bleu et le violet font penser à la lumière d'un ordinateur. Le rouge attire l'œil sur les alertes, comme le message « sauve-moi ».
+- **Typographies :** **Orbitron** (gras, pour les titres et les indices) et **Roboto Mono** (normal et gras, pour les liens, les descriptions et le générique).
+
+  ![Exemples des typographies](img/typographies.jpg)
+
+    - **Quel est le lien avec le projet?** Ces polices ressemblent au texte d'un ordinateur ou d'une adresse web. Elles aident à repérer les indices et les liens cachés.
+- **Ambiance sonore et musique :** Une voix simple et directe au micro, une musique sombre en fond, des bruits de clavier et des grésillements légers quand l'histoire devient plus tendue.
+
+---
 
 ## 4. Le scénarimage
 
-![Scénarimage Signal Corrompu](img/scenarimage.jpg) (placeholder)
+![Scénarimage Signal Corrompu](img/scenarimage.jpg)
 
-- Scène 1 : Le travail tard le soir — Plan sur le bureau sombre éclairé par l'écran d'ordinateur ; la voix d'Alex explique calmement qu'il cherche des effets vidéo pour son travail d'école (éclairage bleu froid, léger bruit de ventilateur d'ordinateur).
-- Scène 2 : Le fichier étrange — Gros plan sur l'écran où la vidéo `signal_00.mp4` s'ouvre avec des défauts d'image bleus et rouges ; on voit la chambre déformée et le double difforme qui copie les gestes d'Alex avec un retard (cadrage serré, grésillements de plus en plus forts).
-- Scène 3 : La sortie de l'écran — Le double déformé passe sa main à travers l'écran dans un grand bruit de parasites ; écran noir pendant une seconde, puis on voit Alex assis devant son bureau avec un défaut d'image sur le visage, pendant que le vrai Alex crie à l'aide depuis l'intérieur de l'écran.
+- **Scène 1 (partie 1, le code QR « sauve-moi ») :** Plan sur le bureau sombre d'Alex, éclairé par son écran. Il télécharge `signal_00.mp4`.
+    - Cadrage : plan moyen, puis gros plan sur l'écran.
+    - Éclairage : bleu froid.
+    - Son : bruit de ventilateur, puis un premier grésillement.
+    - Indice : un lien à l'envers dans la description mène à la partie 2.
+- **Scène 2 (partie 3, le revirement) :** On découvre que la voix qui raconte est celle du vrai Alex, piégé dans l'écran. Le double le regarde à travers la vitre.
+    - Cadrage : plans serrés qui alternent entre les deux Alex.
+    - Éclairage : violet, avec des flashs rouges.
+    - Son : voix déformée du double, parasites de plus en plus forts.
+    - Indice : un code QR près du piano de la cafétéria débloque la partie 4.
+- **Scène 3 (partie 5, la fin) :** Le double sort de l'écran dans un grand bruit de parasites. Écran noir une seconde, puis Alex apparaît avec un défaut d'image sur le visage.
+    - Cadrage : plan fixe sur le bureau, puis gros plan sur le visage qui bugge.
+    - Éclairage : rouge alerte, puis retour au bleu froid.
+    - Son : parasites, puis silence.
+
+---
 
 ## 5. Le plan de développement
 
 ### Préproduction
 
-- Tâche : Écrire l'histoire complète et le texte que je vais lire au micro.
-- Tâche : Dessiner ou monter les images du scénarimage et préparer la liste des visuels à créer.
-- Tâche : Choisir les musiques sombres et les bruitages gratuits (grésillements, clics, parasites).
-- Intervenants : Scénariste et réalisateur (moi-même).
-- Livrable de fin de phase : Texte de narration terminé et scénarimage prêt.
+- Tâche : Écrire l'histoire des 5 parties et préparer les énigmes (lien à l'envers, lien caché, indice du piano).
+- Tâche : Créer les codes QR pour l'entrée de l'école et le piano de la cafétéria, et vérifier que tous les liens fonctionnent.
+- Tâche : Préparer les visuels, les textes à lire au micro et demander la permission à l'école pour installer les affiches.
+- Intervenants : Scénariste, réalisateur et créateur des énigmes (moi-même).
+- Livrable de fin de phase : Histoire des 5 parties terminée, codes QR prêts et permission de l'école obtenue.
 
 ### Production
 
-- Tâche : Enregistrer ma voix au micro pour raconter l'histoire (avec une voix normale pour Alex et une voix modifiée pour le double).
-- Tâche : Créer les visuels, les fausses fenêtres d'ordinateur et les images déformées du double.
-- Tâche : Prendre des photos ou des visuels d'ambiance d'une chambre sombre éclairée par un écran.
-- Intervenants : Narrateur au micro et créateur visuel (moi-même).
-- Livrable de fin de phase : Toutes les pistes de voix enregistrées et toutes les images prêtes à être assemblées.
+- Tâche : Enregistrer la voix au micro pour les 5 parties (voix normale pour Alex, voix modifiée pour le double).
+- Tâche : Créer les visuels simples, les fausses fenêtres d'ordinateur et les images déformées.
+- Tâche : Installer les affiches avec les codes QR aux endroits prévus dans l'école.
+- Intervenants : Narrateur et créateur visuel (moi-même).
+- Livrable de fin de phase : Les 5 vidéos tournées ou créées et les codes QR en place.
 
 ### Postproduction
 
-- Tâche : Assembler les images et les pistes de voix ensemble dans le bon rythme.
-- Tâche : Ajouter les effets de déformation d'image et ajuster les couleurs sombres et bleutées.
-- Tâche : Régler le volume entre ma voix, la musique sombre et les bruits de parasites, puis exporter la vidéo finale.
-- Intervenants : Monteur vidéo et mixeur sonore (moi-même).
-- Livrable de fin de phase : Vidéo finale complète en haute définition prête à être publiée.
+- Tâche : Assembler les images et les voix de chaque partie, avec un rythme de montage de plus en plus rapide.
+- Tâche : Ajouter les effets de déformation, ajuster les couleurs et régler le volume de la voix, de la musique et des bruits.
+- Tâche : Tester tout le parcours, du code QR de l'entrée jusqu'à la partie 5, pour être sûr qu'il n'y a aucune erreur de lien.
+- Intervenants : Monteur, mixeur sonore et testeur (moi-même), avec un ami qui teste le parcours.
+- Livrable de fin de phase : Les 5 vidéos finales et un parcours complet qui fonctionne sans bogue.
 
 ### Opération
 
-- Tâche : Publier le court-métrage sur YouTube et partager de courts extraits sur TikTok et Instagram.
-- Tâche : Répondre aux commentaires des spectateurs qui cherchent les indices cachés dans la vidéo.
-- Tâche : Envoyer les récompenses numériques aux personnes qui ont financé le projet.
-- Intervenants : Créateur et gestionnaire de la page (moi-même).
-- Livrable (ou mesure de succès) : Vidéo en ligne, nombre de vues atteint et récompenses envoyées.
+- Tâche : Lancer le jeu auprès des étudiants et en parler sur leurs réseaux.
+- Tâche : Suivre la progression des joueurs et donner un petit coup de pouce discret à ceux qui sont bloqués.
+- Tâche : Envoyer les récompenses aux personnes qui ont financé le projet.
+- Intervenants : Créateur du projet et gestionnaire de la page (moi-même).
+- Livrable (ou mesure de succès) : Au moins **[À AJUSTER : 20]** joueurs qui arrivent à la partie 5 et des commentaires positifs sur l'enquête.
 
 ### Les risques
 
-- Risque 1 : Avoir des bruits de fond ou un mauvais son lors de l'enregistrement au micro (solution : enregistrer dans une pièce calme, parler près du micro et nettoyer le son au montage).
-- Risque 2 : Manquer de temps pour faire des effets visuels trop compliqués (solution : garder des effets simples mais efficaces et miser surtout sur l'ambiance sonore et la voix).
+- **Risque 1 :** Un lien à l'envers mal recopié ou un code QR qui ne marche pas. *Solution :* tester chaque code QR et chaque lien avec un téléphone avant le lancement.
+- **Risque 2 :** Les affiches avec les codes QR sont enlevées ou abîmées. *Solution :* demander la permission à l'école avant de les poser et garder une copie de secours à remettre.
+
+---
 
 ## 6. Le plan de financement
 
+L'argent récolté servira à payer le matériel (micro de qualité), l'impression des affiches, les licences de musique et de bruitages, et la mise en ligne du projet.
+
 | Palier | Récompense |
 |---|---|
-| 1 (10 $) | Ton nom dans le générique de fin et accès à la vidéo 2 jours avant tout le monde. |
-| 2 (20 $) | Récompenses du palier 1 + un ensemble de fonds d'écran inspirés du film et la musique d'ambiance à télécharger. |
-| 3 (30 $) | Récompenses d'avant + ton nom ou pseudo caché comme un dossier secret sur l'écran d'ordinateur dans le film. |
+| 1 (10 $) | Ton nom dans le générique final et la liste des indices pour retrouver facilement tout le parcours. |
+| 2 (25 $) | Récompenses du palier 1 + des fonds d'écran du projet et les coulisses (comment les énigmes ont été créées). |
+| 3 (50 $) | Récompenses des paliers 1 et 2 + ton nom ou pseudo caché comme indice secret dans l'une des parties. |
 
-- Promotion de la campagne : Publier des petits extraits vidéo de 15 à 20 secondes sur TikTok et YouTube Shorts avec un moment de suspense à la fin (pourquoi elle rejoint le public cible : les jeunes de 16-25 ans regardent ce format tous les jours et partagent facilement les vidéos d'horreur intrigantes à leurs amis).
+- **Promotion de la campagne :** Installer des affiches mystérieuses avec le code QR « sauve-moi » à l'entrée de l'école et en parler sur les réseaux des étudiants.
+    - **Pourquoi elle rejoint le public cible :** Voir un code QR mystérieux dans la vraie vie pique la curiosité des jeunes et leur donne envie d'essayer tout de suite avec leur téléphone.
+
+---
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : Mélanger une histoire racontée au micro avec des visuels d'ordinateur déformés pour moderniser l'idée classique du monstre qui sort de l'écran.
-- Ce qui le distingue de la concurrence : Pas besoin d'une grosse équipe de tournage : toute la peur vient de l'ambiance sonore, de la voix et d'un montage visuel efficace.
-- Pourquoi il pourrait attirer des contributeurs : C'est un projet original, réaliste à faire et qui permet aux fans d'horreur de voir leur nom caché directement dans l'univers du film.
+- **Ce qui rend le projet innovant :** On transforme l'histoire du double dans l'écran en vrai jeu de piste entre l'école et des liens cachés en ligne. Le revirement est aussi original : la voix qui raconte est celle du vrai Alex, prisonnier de l'écran.
+- **Ce qui le distingue de la concurrence :** Au lieu de seulement regarder une vidéo, les joueurs cherchent eux-mêmes les indices pour débloquer les 5 parties.
+- **Pourquoi il pourrait attirer des contributeurs :** L'enquête avec codes QR et liens secrets est originale, facile à comprendre et amusante à faire entre amis. Les contributeurs peuvent même cacher leur nom dans l'histoire.
+
+---
 
 ## 8. Sources et crédits
-Alex kister pour inspiration
-The ring pour inspiration
-Le reste a faire
-Si le kickStarter est un succès, peut faire des commissions pour des histoires audiovisuelles custom
+
+- **[À REMPLIR : une ligne par image du moodboard (au moins 5) et du scénarimage]** « Titre de l'image », par Auteur, [Source](lien), [Licence](lien)
+- **[À REMPLIR : la musique réellement utilisée]** « Titre de la musique », par Auteur, [Pixabay Audio](https://pixabay.com/music/), [Licence](https://pixabay.com/service/license-summary/)
+- **[À REMPLIR : bruitages utilisés, s'il y en a]** « Titre du bruitage », par Auteur, Source, Licence
+- « Orbitron », par Matt McInerney, [Google Fonts](https://fonts.google.com/specimen/Orbitron), Licence SIL Open Font License
+- « Roboto Mono », par Christian Robertson, [Google Fonts](https://fonts.google.com/specimen/Roboto+Mono), Licence Apache 2.0
+- Inspirations : *Le Cercle* (*The Ring*), de Gore Verbinski (2002) ; *The Mandela Catalogue*, d'Alex Kister (2021)
+- Contenu généré par IA : **[À REMPLIR : outil et version, requête utilisée, ou « Aucun » si tu n'en as pas utilisé]**
