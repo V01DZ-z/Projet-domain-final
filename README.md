@@ -154,7 +154,7 @@ L'argent récolté servira à payer le matériel (micro de qualité), l'impressi
 |---|---|
 | 1 (10 $) | Ton nom dans le générique final et la liste des indices pour retrouver facilement tout le parcours. |
 | 2 (25 $) | Récompenses du palier 1 + des fonds d'écran du projet et les coulisses (comment les énigmes ont été créées). |
-| 3 (50 $) | Récompenses des paliers 1 et 2 + ton nom ou pseudo caché comme indice secret dans l'une des parties et du merch. |
+| 3 (50 $) | Récompenses des paliers 1 et 2 + ton nom ou pseudo caché comme mini indice secret/easter egg dans l'une des parties et du merch. |
 
 - **Promotion de la campagne :** Installer des affiches mystérieuses avec le code QR « sauve-moi » à l'entrée de l'école et en parler sur les réseaux des étudiants.
     - **Pourquoi elle rejoint le public cible :** Voir un code QR mystérieux dans la vraie vie pique la curiosité des jeunes et leur donne envie d'essayer tout de suite avec leur téléphone.
