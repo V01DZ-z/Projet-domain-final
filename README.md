@@ -21,6 +21,10 @@ Ce qui est important pour ce public :
 - pouvoir jouer rapidement avec son téléphone ;
 - une histoire qui avance étape par étape.
 
+### Le problème
+
+Les histoires d'horreur sur Internet se regardent surtout de façon passive : le public lit ou visionne, mais il ne participe pas. Les étudiants veulent vivre l'histoire avec leurs amis, dans leur propre milieu, et pas seulement la regarder sur un écran.
+
 ### La concurrence
 
 | Œuvre comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
@@ -33,7 +37,7 @@ Ce qui est important pour ce public :
 ## 2. Le concept
 
 - **Logline :** Alex, un étudiant en multimédia, veut finir son projet à temps, mais un fichier téléchargé libère un double déformé qui veut prendre sa place. Piégé dans l'écran, il ne peut compter que sur les joueurs qui suivent les indices pour s'en sortir.
-- **Format :** Projet ARG en 5 courtes vidéos d'environ 2 minutes chacune, reliées par des énigmes (codes QR et adresses cachées).
+- **Format :** Projet ARG en 5 courtes vidéos d'environ 2 minutes chacune (10 minutes au total), reliées par des énigmes (codes QR et adresses cachées).
 - **Ton et but :** Ton sombre, mystérieux et un peu stressant. Le but est de divertir et de faire vivre une enquête aux étudiants.
 
 ### Les éléments importants appliqués au projet
@@ -65,22 +69,24 @@ Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne f
 
 ## 3. La direction artistique (moodboard)
 
-![Planche d'inspiration Signal Corrompu](img/moodboard.jpg)
+![Planche d'inspiration Signal Corrompu : affiche « sauve-moi », double déformé, parasites, sortie de l'écran, palette et typographies](img/moodboard.jpg)
 
 - **Palette : « Écran de nuit »** : Noir profond `#0D141A`, Bleu électrique `#00F0FF`, Violet néon `#8A2BE2` et Rouge alerte `#FF2A4B`.
     - **Quel est le lien avec le projet?** Le noir rappelle la nuit et les écrans sombres. Le bleu et le violet font penser à la lumière d'un ordinateur. Le rouge attire l'œil sur les alertes, comme le message « sauve-moi ».
 - **Typographies :** **Orbitron** (gras, pour les titres et les indices) et **Roboto Mono** (normal et gras, pour les liens, les descriptions et le générique).
 
-  ![Exemples des typographies](img/typographies.jpg)
+  ![Exemples des typographies Orbitron et Roboto Mono](img/typographies.jpg)
 
     - **Quel est le lien avec le projet?** Ces polices ressemblent au texte d'un ordinateur ou d'une adresse web. Elles aident à repérer les indices et les liens cachés.
 - **Ambiance sonore et musique :** Une voix simple et directe au micro, une musique sombre en fond, des bruits de clavier et des grésillements légers quand l'histoire devient plus tendue.
 
 ---
 
-## 4. Le drawio
+## 4. Le scénarimage
 
-![Scénarimage Signal Corrompu](img/signal-corrompu-arg.jpg)
+Le schéma ci-dessous montre le déroulement de l'ARG : les 5 vidéos, les énigmes à résoudre et les deux endroits du monde réel (l'affiche à l'entrée et le code QR du piano). Les trois scènes clés sont décrites plus bas.
+
+![Schéma du déroulement de l'ARG Signal Corrompu : monde réel, énigmes et vidéos](img/scenarimage.jpg)
 
 - **Scène 1 (partie 1, le code QR « sauve-moi ») :** Plan sur le bureau sombre d'Alex, éclairé par son écran. Il télécharge `signal_00.mp4`.
     - Cadrage : plan moyen, puis gros plan sur l'écran.
@@ -164,6 +170,8 @@ L'argent récolté servira à payer le matériel (micro de qualité), l'impressi
 ---
 
 ## 8. Sources et crédits
+
 - « Orbitron », par Matt McInerney, [Google Fonts](https://fonts.google.com/specimen/Orbitron), Licence SIL Open Font License
 - « Roboto Mono », par Christian Robertson, [Google Fonts](https://fonts.google.com/specimen/Roboto+Mono), Licence Apache 2.0
 - Inspirations : *Le Cercle* (*The Ring*), de Gore Verbinski (2002) ; *The Mandela Catalogue*, d'Alex Kister (2021)
+- Contenu généré par IA : **[À REMPLIR : outil et version, requête utilisée, ou « Aucun » si tu n'en as pas utilisé]**
