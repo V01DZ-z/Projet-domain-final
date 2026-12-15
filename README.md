@@ -137,7 +137,7 @@ Le schéma ci-dessous montre le déroulement de l'ARG : les 5 vidéos, les énig
 - Tâche : Suivre la progression des joueurs et donner un petit coup de pouce discret à ceux qui sont bloqués.
 - Tâche : Envoyer les récompenses aux personnes qui ont financé le projet.
 - Intervenants : Créateur du projet et gestionnaire de la page (moi-même).
-- Livrable (ou mesure de succès) : Au moins **[À AJUSTER : 20]** joueurs qui arrivent à la partie 5 et des commentaires positifs sur l'enquête.
+- Livrable (ou mesure de succès) : Au moins **20** joueurs (aucune limite) qui arrivent à la partie 5 et des commentaires positifs sur l'enquête.
 
 ### Les risques
 
