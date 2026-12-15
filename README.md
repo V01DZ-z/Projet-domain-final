@@ -4,7 +4,7 @@
 
 - Type de projet : Court-métrage d'horreur en ARG (jeu d'enquête avec codes QR, liens cachés et 5 courtes vidéos)
 - Auteur : Jose Emmanuel Machin Garcia
-- Documentation en ligne : **[À REMPLIR : lien de ta page GitHub Pages]**
+- Documentation en ligne : **[https://github.com/V01DZ-z/Projet-domain-final.git]**
 
 ---
 
