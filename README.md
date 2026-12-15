@@ -86,7 +86,7 @@ Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne f
 
 Le schéma ci-dessous montre le déroulement de l'ARG : les 5 vidéos, les énigmes à résoudre et les deux endroits du monde réel (l'affiche à l'entrée et le code QR du piano). Les trois scènes clés sont décrites plus bas.
 
-![Schéma du déroulement de l'ARG Signal Corrompu : monde réel, énigmes et vidéos](drawio.jpg)
+![Schéma du déroulement de l'ARG Signal Corrompu : monde réel, énigmes et vidéos](signal-corrompu-arg.jpg)
 
 - **Scène 1 (partie 1, le code QR « sauve-moi ») :** Plan sur le bureau sombre d'Alex, éclairé par son écran. Il télécharge `signal_00.mp4`.
     - Cadrage : plan moyen, puis gros plan sur l'écran.
