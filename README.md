@@ -75,7 +75,7 @@ Le projet transforme une histoire d'horreur en jeu de piste. Les étudiants ne f
     - **Quel est le lien avec le projet?** Le noir rappelle la nuit et les écrans sombres. Le bleu et le violet font penser à la lumière d'un ordinateur. Le rouge attire l'œil sur les alertes, comme le message « sauve-moi ».
 - **Typographies :** **Orbitron** (gras, pour les titres et les indices) et **Roboto Mono** (normal et gras, pour les liens, les descriptions et le générique).
 
-  ![Exemples des typographies Orbitron et Roboto Mono](img/typographies.jpg)
+  ![Exemples des typographies Orbitron et Roboto Mono](typographies.jpg)
 
     - **Quel est le lien avec le projet?** Ces polices ressemblent au texte d'un ordinateur ou d'une adresse web. Elles aident à repérer les indices et les liens cachés.
 - **Ambiance sonore et musique :** Une voix simple et directe au micro, une musique sombre en fond, des bruits de clavier et des grésillements légers quand l'histoire devient plus tendue.
