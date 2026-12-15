@@ -173,5 +173,5 @@ L'argent récolté servira à payer le matériel (micro de qualité), l'impressi
 
 - « Orbitron », par Matt McInerney, [Google Fonts](https://fonts.google.com/specimen/Orbitron), Licence SIL Open Font License
 - « Roboto Mono », par Christian Robertson, [Google Fonts](https://fonts.google.com/specimen/Roboto+Mono), Licence Apache 2.0
-- Inspirations : *Le Cercle* (*The Ring*), de Gore Verbinski (2002) ; *The Mandela Catalogue*, d'Alex Kister (2021)
-- Contenu généré par IA : **[À REMPLIR : outil et version, requête utilisée, ou « Aucun » si tu n'en as pas utilisé]**
+- Inspirations : *Le Cercle* (*The Ring*), de Gore Verbinski (2002) ; *The Mandela Catalogue*, d'Alex Kister (2021)  ; *Gravity Falls*, d' Alex Hirsch
+
